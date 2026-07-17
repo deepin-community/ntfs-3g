@@ -1,3 +1,9 @@
+ntfs-3g (1:2022.10.3-5+deb13u1deepin3) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-42618 - compress.c: Harden LZNT1 sub-block decompression bounds checks.
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 10:53:50 +0800
+
 ntfs-3g (1:2022.10.3-5+deb13u1deepin2) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
