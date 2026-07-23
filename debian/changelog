@@ -1,3 +1,9 @@
+ntfs-3g (1:2022.10.3-5+deb13u1deepin7) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-56135 - ACLs: Fix inherited ACL buffer sizing.
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 10:53:50 +0800
+
 ntfs-3g (1:2022.10.3-5+deb13u1deepin6) unstable; urgency=medium
 
   * fix(cve): CVE-2026-46571 - reparse.c: Bounds-check locase index in ntfs_fix_file_name.
