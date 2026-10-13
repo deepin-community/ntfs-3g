@@ -1,15 +1,28 @@
-ntfs-3g (1:2022.10.3-5+deb13u1deepin2) unstable; urgency=medium
+ntfs-3g (1:2022.10.3-5+deb13u3) trixie-security; urgency=high
 
-  * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
+  * Non-maintainer upload by the Security Team.
+  * [NTFS-3G-SA_2026-06-1_05] Heap out of bounds read/write in ntfs_ie_add_vcn()
+  * [NTFS-3G-SA_2026-06-1_07] Heap data corruption in
+    ntfs_mapping_pairs_decompress_i()
+  * [NTFS-3G-SA_2026-06-1_08] Heap buffer overflow in ntfs_external_attr_find()
+  * [NTFS-3G-SA_2026-06-1_10] Heap buffer overflow in ntfs_ea_check_wsldev()
+  * [NTFS-3G-SA_2026-06-1_11] Heap buffer overflow in ntfs_check_restart_area()
+  * [NTFS-3G-SA_2026-06-1_12] Denial-of-service in
+    ntfs_inode_attach_all_extents()
+  * [NTFS-3G-SA_2026-06-1_19] Heap buffer overflow in ntfs_same_sid()
+  * [NTFS-3G-SA_2026-06-1_20] Heap buffer overflow in ntfs_acl_owner()
+  * Revert "attrib.c: check the multi sector transfer fixup on read"
 
- -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 17:22:20 +0800
+ -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 01 Oct 2026 23:06:57 +0200
 
-ntfs-3g (1:2022.10.3-5+deb13u1deepin1) unstable; urgency=medium
+ntfs-3g (1:2022.10.3-5+deb13u2) trixie-security; urgency=high
 
-  * Revert changes around 64-bit time_t transition.
-  * 0001-deepin-sw_64-support.diff
+  * Non-maintainer upload by the Security Team.
+  * Fix multiple vulnerabilities (CVE-2026-42616, CVE-2026-42617,
+    CVE-2026-42618, CVE-2026-46569, CVE-2026-46570, CVE-2026-46571,
+    CVE-2026-46572, CVE-2026-56135, CVE-2026-56136)
 
- -- Tianyu Chen <sweetyfish@deepin.org>  Wed, 22 Apr 2026 17:33:11 +0800
+ -- Salvatore Bonaccorso <carnil@debian.org>  Wed, 15 Jul 2026 07:02:26 +0200
 
 ntfs-3g (1:2022.10.3-5+deb13u1) trixie-security; urgency=high
 
