@@ -1,3 +1,9 @@
+ntfs-3g (1:2022.10.3-5+deb13u1deepin10) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-138546 - ea: Bounds check EA records in ntfs_ea_check_wsldev().
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 10:53:50 +0800
+
 ntfs-3g (1:2022.10.3-5+deb13u1deepin9) unstable; urgency=medium
 
   * fix(cve): CVE-2026-46570 - index: Cap B tree depth in ntfs_index_walk_down to MAX_PARENT_VCN.
