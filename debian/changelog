@@ -4,6 +4,10 @@ ntfs-3g (1:2022.10.3-5+deb13u1deepin11) unstable; urgency=medium
     overflow.   Upstream: https://github.com/tuxera/ntfs-
     3g/commit/3fcf2093343eaffeb3d84417fc73ecaab3722965,https://github.co
     m/tuxera/ntfs-3g/commit/e555f63a03fb00572e3acf7f3f0f38d4b374ad1b
+  * fix(cve): CVE-2026-156908 (high) - Reject mapping pairs whose run
+    lengths overflow the vcn.   Upstream:
+    https://github.com/tuxera/ntfs-
+    3g/commit/2c3ad604dcdbcf9f419d5df5d3e1122a5f729ac7
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 00:02:30 +0800
 
