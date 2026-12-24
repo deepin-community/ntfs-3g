@@ -7,6 +7,10 @@ ntfs-3g (1:2022.10.3-5+deb13u1deepin10) unstable; urgency=medium
   * fix(cve): CVE-2026-156899 (medium) - Do not log pointers in error
     messages.   Upstream: https://github.com/tuxera/ntfs-
     3g/commit/a767086692687708a2fde4cbbc4a3b6ed12b4228
+  * fix(cve): CVE-2026-159220 (unknown) - Reject corrupt attribute list
+    entries when walking the list.   Upstream:
+    https://github.com/tuxera/ntfs-
+    3g/commit/1b938f54f731ba5046ed0a4439c666d7b11150eb
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 10:53:50 +0800
 
