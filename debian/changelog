@@ -4,6 +4,9 @@ ntfs-3g (1:2022.10.3-5+deb13u1deepin10) unstable; urgency=medium
   * fix(cve): CVE-2026-156904 (medium) - ea.c: Fix out-of-bounds read in
     'ntfs_need_ea'.   Upstream: https://github.com/tuxera/ntfs-
     3g/commit/da0d6a292daa12c279c3f6c3f3894fbb0d067cbb
+  * fix(cve): CVE-2026-156899 (medium) - Do not log pointers in error
+    messages.   Upstream: https://github.com/tuxera/ntfs-
+    3g/commit/a767086692687708a2fde4cbbc4a3b6ed12b4228
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 10:53:50 +0800
 
