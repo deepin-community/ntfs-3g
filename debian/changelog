@@ -1,3 +1,12 @@
+ntfs-3g (1:2022.10.3-5+deb13u1deepin11) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-156906 (high) - Fix the bitmap run position
+    overflow.   Upstream: https://github.com/tuxera/ntfs-
+    3g/commit/3fcf2093343eaffeb3d84417fc73ecaab3722965,https://github.co
+    m/tuxera/ntfs-3g/commit/e555f63a03fb00572e3acf7f3f0f38d4b374ad1b
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 25 Dec 2026 00:02:30 +0800
+
 ntfs-3g (1:2022.10.3-5+deb13u1deepin10) unstable; urgency=medium
 
   * fix(cve): CVE-2026-138546 - ea: Bounds check EA records in ntfs_ea_check_wsldev().
